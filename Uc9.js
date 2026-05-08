@@ -1,2 +1,6 @@
 console.log("Hello Word");
-console.log("Aula 01, Aprendendo sobre GitHub")
+
+function multiplicacao(a , b){
+    return 2 * 4; 
+    
+}
